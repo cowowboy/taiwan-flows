@@ -1,1 +1,1 @@
-{"date":"2026-12-15","status":"ok","note":"","sources":{"daily":"2026-12-15","totals":"2026-12-15","futures":"2026-12-15","foreign":"2026-12-15"},"checked_at":"2026-12-15T20:10:52.621390+08:00","healthcheck":{"date":"2026-12-15","checked_at":"2026-12-15T20:10:52.614353+08:00","severity":"ok","compared":2574,"mismatch":0,"mismatch_pct":0.0,"worst":[]}}
+{"date":"2026-12-16","status":"no_data","note":"非交易日或資料尚未更新","sources":{"daily":"2026-12-15","totals":"2026-12-15","futures":"2026-12-15","foreign":"2026-12-15"},"checked_at":"2026-12-16T14:39:04.111131+08:00"}
